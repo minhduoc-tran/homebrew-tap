@@ -14,8 +14,8 @@ cask "cast" do
   app "Cast.app"
 
   # Signed ad hoc, not notarized: lift the quarantine so it opens on first launch.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Cast.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "/Applications/Cast.app"]
   end
 
   zap trash: "~/.config/cast"
