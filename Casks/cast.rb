@@ -1,7 +1,7 @@
 cask "cast" do
   # Kept current by .github/workflows/update-cast.yml from cast's latest release.
-  version "0.1.61"
-  sha256 "99df30b3a5eb7e6d25dde9a70e4c75a57dbbc690b7e86029615da691d3405cbd"
+  version "0.1.62"
+  sha256 "92a52ad6da1ef31067ab4f7ecb8f6b00e0db59551377b9a70e0b828ea2945e02"
 
   url "https://github.com/minhduoc-tran/cast/releases/download/v#{version}/Cast-#{version}-arm64.zip"
   name "Cast"
